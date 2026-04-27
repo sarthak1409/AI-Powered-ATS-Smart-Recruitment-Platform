@@ -182,5 +182,5 @@ This project is licensed under the **MIT License**. You are free to use, modify,
 ---
 
 ## 🤝 Author
-Created with ❤️ for Academic Excellence. 
+Created with ❤️ by Sarthak Bhaskar Maddi for Academic Excellence. 
 Designed and Implemented for Final Year Project requirements.
